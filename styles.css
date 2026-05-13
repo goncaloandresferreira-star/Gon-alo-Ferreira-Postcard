@@ -1,0 +1,73 @@
+ body {
+	background: black;
+	margin: 0;
+	font-family: Arial, sans-serif;
+}
+* {
+	box-sizing: border-box;
+}
+.postcard {
+	background-color: white;
+	width: 400px;
+	height: 300px;
+	margin: 40px auto;
+	display: flex;
+	flex-direction: column;
+}
+
+.postcard-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 16px;
+}
+.postcard-header img {
+	width: 50px;
+	height: 50px;
+	object-fit: contain;
+}
+.postcard-header h1 {
+	margin: 0;
+}
+.postcard-body {
+	display: flex;
+	flex: 1;
+	gap: 16px;
+	padding: 16px;
+}
+.body-left,
+.body-right {
+	flex: 1;
+	padding: 12px;
+	background:white;
+}
+.body-left p {
+	margin: 0 0 12px;
+	font-size: 14px;
+}
+.body-left p:first-child {
+	margin-top: 0;
+}
+.body-right input {
+	width: 100%;
+	border: none;
+	border-bottom: 1px solid grey;
+	outline: none;
+	background: transparent;
+	padding: 8px 4px;
+	margin-bottom: 12px;
+	font-size: 14px;
+}
+.body-right input:last-child {
+	margin-bottom: 0;
+}
+.postcard-footer {
+	text-align: center;
+}
+button {
+	background-color: black;
+	color: white;
+	padding: 10px 24px;
+	border: none;
+	cursor: pointer;
+}
